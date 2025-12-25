@@ -1,0 +1,51 @@
+# Android Studio
+.idea/
+.gradle/
+local.properties
+gradle.properties
+gradle/
+build/
+out/
+
+# Android
+app/build/
+app/src/main/assets/
+
+# Local configuration file
+local.properties
+
+# Version control
+vcs.xml
+
+# External native build configuration
+.externalNativeBuild/
+
+# Release notes
+release-notes.txt
+
+# Debug files
+**/debug.log
+**/debug.log.*
+
+# Native files
+**/native-lib-debug.so
+**/native-lib-release.so
+
+# Keystore
+*.jks
+*.keystore
+
+# Generated files
+**/build/
+**/out/
+
+# Gradle
+.gradle
+build/
+
+# Local configuration
+local.properties
+app/build/
+app/src/main/assets/
+
+/app/.gitignore

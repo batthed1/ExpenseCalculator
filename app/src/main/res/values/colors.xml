@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Цвета для светлой темы -->
+    <color name="light_primary">#6200EE</color>
+    <color name="light_on_primary">#FFFFFF</color>
+    <color name="light_secondary">#03DAC5</color>
+    <color name="light_on_secondary">#000000</color>
+    <color name="light_background">#FFFFFF</color>
+    <color name="light_on_background">#000000</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_on_surface">#000000</color>
+    <color name="light_card_background">#F5F5F5</color>
+    <color name="light_card_stroke">#E0E0E0</color>
+
+    <!-- Цвета для темной темы -->
+    <color name="dark_primary">#BB86FC</color>
+    <color name="dark_on_primary">#000000</color>
+    <color name="dark_secondary">#03DAC5</color>
+    <color name="dark_on_secondary">#000000</color>
+    <color name="dark_background">#121212</color>
+    <color name="dark_on_background">#FFFFFF</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_on_surface">#FFFFFF</color>
+    <color name="dark_card_background">#2D2D2D</color>
+    <color name="dark_card_stroke">#333333</color>
+    <!-- Добавьте в colors.xml -->
+    <color name="chart_legend_color">#FFFFFF</color>
+    <color name="chart_legend_color_dark">#FFFFFF</color>
+</resources>

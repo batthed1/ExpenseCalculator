@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExpenseCalculator</string>
+    <string name="new_transaction">Новая операция</string>
+    <string name="amount_hint">Сумма (₽)</string>
+    <string name="description_hint">Описание</string>
+    <string name="save_button">Сохранить</string>
+</resources>
